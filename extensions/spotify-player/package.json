@@ -47,7 +47,8 @@
     "clemenzi",
     "0xdhrv",
     "stefanbd",
-    "vedant_mahajan"
+    "vedant_mahajan",
+    "milvintsiss"
   ],
   "pastContributors": [
     "bkeys818",
@@ -447,13 +448,13 @@
       "name": "justPlay",
       "title": "Just Play",
       "subtitle": "Spotify",
-      "description": "Quickly start playing a song based on your query.",
+      "description": "Quickly start playing a song based on your query, or play a Spotify link (song, playlist, album, artist, podcast or episode).",
       "mode": "no-view",
       "disabledByDefault": true,
       "arguments": [
         {
           "name": "query",
-          "placeholder": "Song / Artist",
+          "placeholder": "Song / Artist / Spotify Link",
           "type": "text",
           "required": true
         }
@@ -579,7 +580,7 @@
   },
   "scripts": {
     "build": "ray build",
-    "test": "node --test src/__tests__/library.test.mjs src/__tests__/lyrics.test.mjs",
+    "test": "node --test src/__tests__/library.test.mjs src/__tests__/lyrics.test.mjs src/__tests__/justPlay.test.mjs",
     "test:memory": "node --expose-gc --max-old-space-size=100 src/__tests__/memory.mjs",
     "dev": "ray develop",
     "fix-lint": "ray lint --fix",

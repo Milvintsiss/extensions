@@ -8,7 +8,7 @@ import { getMyDevices } from "./getMyDevices";
 import { transfersSettled } from "./transferMyPlayback";
 import retry from "async-retry";
 
-type ContextTypes = "album" | "artist" | "playlist" | "track" | "show" | "episode";
+export type ContextTypes = "album" | "artist" | "playlist" | "track" | "show" | "episode";
 
 type PlayProps = {
   id?: string | undefined;

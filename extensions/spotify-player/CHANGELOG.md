@@ -1,5 +1,11 @@
 # Spotify Player Changelog
 
+## [Play Spotify Links with Just Play] - {PR_MERGE_DATE}
+
+- **Just Play** plays a Spotify link (`https://open.spotify.com/…` or `spotify:…`) directly, whether it points to a song, playlist, album, artist, podcast or episode. Other text is still searched as a song, as before.
+- Spotify links that Just Play can't play, such as Liked Songs or short `spotify.link` links, show "Unsupported Spotify link" instead of being searched as a song title.
+- The README explains how to start a favorite playlist from a Quicklink.
+
 ## [Synced Lyrics in Find Lyrics] - 2026-12-01
 
 - Added real-time synced lyrics support to **Find Lyrics** using LRCLIB timestamps with local playback progress extrapolation and automatic track-change updates.
